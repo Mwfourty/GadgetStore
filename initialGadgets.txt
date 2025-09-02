@@ -1,0 +1,165 @@
+            <!--<div class="card-group laptops-category">
+                <div class="card asus-laptop">
+                    <div class="fav-icon">
+                        <i class="fa-solid fa-plus" title="Compare specs"></i>
+                        <i class="fa-solid fa-heart" title="Add to Favorites"></i>
+                    </div>
+                    <img src="./Gadget Images/laptop1.png" alt="Laptop1">
+                    <hr>
+                    <p>Asus Laptop</p>
+                    <h4>R 9 999.99</h4>
+                </div>
+                <div class="card">
+                    <div class="fav-icon">
+                        <i class="fa-solid fa-plus" title="Compare specs"></i>
+                        <i class="fa-solid fa-heart" title="Add to Favorites"></i>
+                    </div>
+                    <img src="./Gadget Images/laptop2.png" alt="Laptop2">
+                    <hr>
+                    <p>HP Laptop</p>
+                    <h4>R 7 999.99</h4>
+                </div>
+                <div class="card">
+                    <div class="fav-icon">
+                        <i class="fa-solid fa-plus" title="Compare specs"></i>
+                        <i class="fa-solid fa-heart" title="Add to Favorites"></i>
+                    </div>
+                    <img src="./Gadget Images/laptop3.png" alt="Laptop3">
+                    <hr>
+                    <p>Lenovo Laptop</p>
+                    <h4>R 5 999.99</h4>
+                </div>
+                <div class="card">
+                    <div class="fav-icon">
+                        <i class="fa-solid fa-plus" title="Compare specs"></i>
+                        <i class="fa-solid fa-heart" title="Add to Favorites"></i>
+                    </div>
+                    <img src="./Gadget Images/laptop4.png" alt="Laptop4">
+                    <hr>
+                    <p>Acer Notebook</p>
+                    <h4>R 6 075.00</h4>
+                </div>
+                <div class="card">
+                    <div class="fav-icon">
+                        <i class="fa-solid fa-plus" title="Compare specs"></i>
+                        <i class="fa-solid fa-heart" title="Add to Favorites"></i>
+                    </div>
+                    <img src="./Gadget Images/laptop5.png" alt="Laptop5">
+                    <hr>
+                    <p>Dell Laptop</p>
+                    <h4>R 5 499.99</h4>
+                </div>
+                <div class="card">
+                    <div class="fav-icon">
+                        <i class="fa-solid fa-plus" title="Compare specs"></i>
+                        <i class="fa-solid fa-heart" title="Add to Favorites"></i>
+                    </div>
+                    <img src="./Gadget Images/laptop6.png" alt="Laptop6">
+                    <hr>
+                    <p>HP Pavillion Laptop</p>
+                    <h4>R 11 999.99</h4>
+                </div>
+                <div class="card">
+                    <div class="fav-icon">
+                        <i class="fa-solid fa-plus" title="Compare specs"></i>
+                        <i class="fa-solid fa-heart" title="Add to Favorites"></i>
+                    </div>
+                    <img src="./Gadget Images/laptop7.png" alt="Laptop7">
+                    <hr>
+                    <p>Samsung Laptop</p>
+                    <h4>R 10 799.99</h4>
+                </div>
+                <div class="card">
+                    <div class="fav-icon">
+                        <i class="fa-solid fa-plus" title="Compare specs"></i>
+                        <i class="fa-solid fa-heart" title="Add to Favorites"></i>
+                    </div>
+                    <img src="./Gadget Images/laptop8.png" alt="Laptop8">
+                    <hr>
+                    <p>ProLine Laptop</p>
+                    <h4>R 4 999.99</h4>
+                </div>
+            </div>
+            <div class="card-group smartphones-category">
+                Smartphones
+                <div class="card">
+                    <div class="fav-icon">
+                        <i class="fa-solid fa-plus" title="Compare"></i>
+                        <i class="fa-solid fa-heart" title="Add to Favorites"></i>
+                    </div>
+                    <img src="./Gadget Images/phone1.png" alt="Phone">
+                    <hr>
+                    <p>iPhone 16</p>
+                    <h4>R 17 999.99</h4>
+                </div>
+                <div class="card">
+                    <div class="fav-icon">
+                        <i class="fa-solid fa-plus" title="Compare specs"></i>
+                        <i class="fa-solid fa-heart" title="Add to Favorites"></i>
+                    </div>
+                    <img src="./Gadget Images/phone2.png" alt="Phone2">
+                    <hr>
+                    <p>iPhone 16 Pro</p>
+                    <h4>R 29 999.99</h4>
+                </div>
+                <div class="card">
+                    <div class="fav-icon">
+                        <i class="fa-solid fa-plus" title="Compare"></i>
+                        <i class="fa-solid fa-heart" title="Add to Favorites"></i>
+                    </div>
+                    <img src="./Gadget Images/phone3.png" alt="Phone3">
+                    <hr>
+                    <p>Huawei Pura 70 Ultra</p>
+                    <h4>R 15 999.99</h4>
+                </div>
+                <div class="card">
+                    <div class="fav-icon">
+                        <i class="fa-solid fa-plus" title="Compare"></i>
+                        <i class="fa-solid fa-heart" title="Add to Favorites"></i>
+                    </div>
+                    <img src="./Gadget Images/phone4.png" alt="Phone4">
+                    <hr>
+                    <p>Samsung A55</p>
+                    <h4>R 7 999.99</h4>
+                </div>
+                <div class="card">
+                    <div class="fav-icon">
+                        <i class="fa-solid fa-plus" title="Compare"></i>
+                        <i class="fa-solid fa-heart" title="Add to Favorites"></i>
+                    </div>
+                    <img src="./Gadget Images/phone5.png" alt="Phone5">
+                    <hr>
+                    <p>Samsung S25 Ultra</p>
+                    <h4>R 33 999.99</h4>
+                </div>
+                <div class="card">
+                    <div class="fav-icon">
+                        <i class="fa-solid fa-plus" title="Compare"></i>
+                        <i class="fa-solid fa-heart" title="Add to Favorites"></i>
+                    </div>
+                    <img src="./Gadget Images/phone7.png" alt="Phone6">
+                    <hr>
+                    <p>Samsung S25 Plus</p>
+                    <h4>R 20 000.00</h4>
+                </div>
+                <div class="card">
+                    <div class="fav-icon">
+                        <i class="fa-solid fa-plus" title="Compare"></i>
+                        <i class="fa-solid fa-heart" title="Add to Favorites"></i>
+                    </div>
+                    <img src="./Gadget Images/phone8.png" alt="Phone7">
+                    <hr>
+                    <p>Google Pixel 8 Pro</p>
+                    <h4>R 25 999.99</h4>
+                </div>
+                <div class="card">
+                    <div class="fav-icon">
+                        <i class="fa-solid fa-plus" title="Compare"></i>
+                        <i class="fa-solid fa-heart" title="Add to Favorites"></i>
+                    </div>
+                    <img src="./Gadget Images/phone9.png" alt="Phone8">
+                    <hr>
+                    <p>Oppo Reno12</p>
+                    <h4>R 16 999.99</h4>
+                </div>
+            </div>-->

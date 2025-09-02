@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechTwinz | Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+    <header class="navigation">
+        <div class="logo">
+            <img src="./Webside Images/TechTwinz Logo.png" alt="Logo">
+        </div>
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="./About/about.html" class="nav-link">About</a></li>
+                <li><a href="./Contact/contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="search-bar">
+            <input type="text" placeholder="Search">
+            <span class="search-icon" id="search-btn">
+                <i class="fa-solid fa-magnifying-glass" title="Search"></i>
+            </span>
+        </div>
+    </header>
+    <h3 id="category-result">Laptops</h3>
+    <main class="wrapper">
+        <section class="category-container" id="category-container"> <!-- Search and Display -->
+            <!-- Cards rendered in here -->
+        </section>
+        <section id="specs-section" class="specs-container">
+            <h3 id="specs-result">Specifications</h3>
+            <div id="specs-details">
+                <!-- Specs data rendered here -->
+            </div>
+        </section>
+
+        <aside class="favourite-container"> <!-- Bookmarking(Favorites) -->
+            <h3>Favourites</h3>
+            <div id="favourites-list">
+                <!-- Favorite gadgets rendered here-->
+                <p class="fav-placeholder">No favourites yet.</p>
+            </div>
+        </aside>
+        <aside class="compare-container"> <!-- Compare -->
+            <h3>Compare</h3>
+            <div id="compare-list">
+                <!-- Comparison specs rendered here -->
+                <p class="comp-placeholder">Select two gadgets for comparison.</p>
+            </div>
+        </aside>
+    </main>
+    <script src="gadgets.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
